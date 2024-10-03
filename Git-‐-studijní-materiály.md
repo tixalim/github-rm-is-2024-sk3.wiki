@@ -1,7 +1,7 @@
 ## Základní git příkazy
- - 'git clone'
- - 'git fetch'
- - 'git branch'
+ - 'git clone' (clonování repa skrz cmd)
+ - 'git fetch' (spojení vzdáleného repa s lokálem)
+ - 'git branch' ()
  - 'git pull'
  - 'git push'
 
