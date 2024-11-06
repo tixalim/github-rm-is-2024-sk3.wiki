@@ -23,6 +23,8 @@
  - 'git config --global --unset user.name'
  - 'git config --global --unset user.email'
 
+pro otevření projetu v extra okně: code .
+
 
 
 
